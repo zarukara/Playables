@@ -1,0 +1,119 @@
+Dudester / Playworks export investigation — 2026-11-29
+
+Result
+The original ScenesCollection failure is fixed locally and verified in the
+running Unity Editor. A complete Develop Build is NOT successful yet: two
+subsequent builds stop on a different InputActionAsset exception. No browser
+build was produced or published. Unity remains 6000.3.8f1; Playworks is 7.2.0.
+
+Exact original cause
+LunaTemp/luna.log contained this exception chain:
+  ExportCollectionException: ScenesCollection
+  TypeInitializationException in the built-in resource collector
+  Luna.Unity.Utils.ReflectionException: Field not found!
+  MissingFieldException: UnityEditor.BuiltinResource.m_InstanceID
+
+Metadata inspection of the installed UnityEditor.CoreModule.dll and an actual
+Editor probe both confirm that BuiltinResource has m_Name and m_EntityId
+(UnityEngine.EntityId), but no m_InstanceID. Playworks 7.2.0 reflects the old
+field and unboxes it as System.Int32. This is a specific Unity 6.3 API mismatch,
+not an invalid scene selection or an unsubstantiated version guess.
+
+Changes
+1. Tools/Patch-PlayworksUnity63.ps1 — reproducible, version/hash-guarded local
+   compatibility patch, with an explicit -Restore operation.
+2. Tools/Playworks/7.2.0/scripts/Editor/EditorScripts.dll — installed local DLL,
+   ignored by Git. Only method body 0x06001885 changes: use m_EntityId, unbox
+   EntityId, and use Unity's public implicit conversion to int. Error handling,
+   authorization, supported-version warnings and export stages are unchanged.
+3. This report and the diagnostic evidence files in Docs/Playworks.
+
+Main.unity, runtime code, UI, EditorBuildSettings.asset, Packages, ProjectVersion
+and luna.json were not changed by this fix. Git diff against the pre-fix snapshot
+is empty for the existing Assets, Packages and ProjectSettings files. The
+temporary Editor probe was removed after validation.
+
+Scene selection
+EditorBuildSettings and luna.json already agree:
+  Main: Assets/_Presentation/Scenes/Main.unity — enabled; startupScene = 0
+  SampleScene: disabled
+No scene list correction was necessary.
+
+Verified checks
+- DLL comparison: exactly one method body differs from the official DLL.
+- Running Unity Editor: built-in collector static initialization PASS;
+  Mesh=6, Material=14, Texture=0, Font=1. Texture=0 is the result for the base
+  Texture query; it is not an assertion that the scene has no textures.
+- Script tested against an isolated official DLL copy: apply, repeat without
+  changing anything, and restore to the exact original SHA256 all PASS.
+- Two real Develop Build attempts after the fix:
+  4aa44af2-3036-4d9e-8d36-c73010ff235c
+  a2daf223-7107-4e02-ab4c-92c797356578
+- Main was serialized into LunaTemp/stage1/assets/scenes/0.json (24698 bytes).
+  Materials, meshes, sounds and other intermediate assets were also exported.
+  These intermediate files are NOT a completed playable build.
+- Main scene hash is still:
+  277AA9042CE83069EE3B7B1FEDF20852BB7AED6A09DC11BAD634BA814589E400
+- EditorBuildSettings hash is still:
+  DE1F1F66CE7ABE297D5ADC14434C0DA2B613D49D27E943470482332E58EA1089
+- ProjectVersion hash is still:
+  12FD5A6A7D4CA0EAD22613AC6BF2E8128342B55088881946BB7BC530358DD5E7
+
+Remaining build blocker
+The latest export reports:
+  UnityEngine.MissingReferenceException:
+  The object of type 'UnityEngine.InputSystem.InputActionAsset' has been
+  destroyed but you are still trying to access it.
+The stack reaches Object.get_name() inside Playworks' exception formatter.
+Therefore this trace does not expose the underlying exception that the formatter
+was trying to report; the exact destruction mechanism is NOT established.
+
+Main uses InputSystemUIInputModule with a scene-embedded DefaultInputActions
+asset (fileID 1589090512). PlayerInputReader also uses Keyboard and Gamepad from
+Unity's new Input System. Official Playworks documentation explicitly says the
+new UI input module is unsupported and recommends StandaloneInputModule:
+https://docs.lunalabs.io/docs/playable/common-issues/input/input-not-working/
+
+Completing the playable requires a separately tested input compatibility path
+for Playworks, preserving keyboard/gamepad behavior and UI interactions. Merely
+excluding InputActionAsset or silencing the exception is not a valid solution:
+it could produce a build with broken controls. No such exclusion or replacement
+was made in the existing game. A successful build and browser behavior remain
+UNVERIFIED; another blocker can still appear after input integration is fixed.
+
+Evidence
+- scenes-collection-before.log: original complete exception chain
+- unity63-builtin-probe.txt: results obtained inside Unity
+- develop-build-after.log: latest post-fix Develop Build attempt
+- develop-build-input-blocker.png: actual Editor screenshot of the new error
+- LunaTemp/diagnostics-a2daf223-7107-4e02-ab4c-92c797356578.json:
+  latest plugin diagnostics (local generated file)
+
+Reapply / rollback (PowerShell from D:\Git\Playables\Dudester)
+  .\Tools\Patch-PlayworksUnity63.ps1
+  .\Tools\Patch-PlayworksUnity63.ps1 -Restore
+After either operation use Assets > Refresh in Unity and allow compilation.
+If reapplying after a fresh clone, first install the official 7.2.0 archive at
+Tools/Playworks/7.2.0; vendor binaries are intentionally not stored in Git.
+The script refuses unknown versions/hashes instead of patching blindly.
+
+Official DLL SHA256:
+A8D1A6F5C87DBE81B53BCC310CC13FBF4CB31B62C2E7C7B05A34136F8B38421F
+Patched DLL SHA256:
+1E9938C1B45E7AC549B747D67961D386A0580AE2522C4866AEF7B3315DC93270
+Original DLL copy: .utmp/playworks-unity63/EditorScripts.original.dll
+Additional backup: .utmp/playworks-scenes-before-2026-11-29/
+Git rollback reference: refs/codex/backup/playworks-scenes-2026-11-29
+Snapshot commit: b10172a33913b7f70938578a2b10abacb789ae36
+The Git snapshot preserves tracked pre-existing work without resetting it;
+the ignored vendor DLL and untracked luna.json have separate filesystem backups.
+
+Risk / next manual work
+This is an unofficial, narrowly scoped compatibility patch, not full Unity 6.3
+support. The lowest-risk long-term replacement is an official Playworks fix for
+this API change while keeping Unity 6000.3.8f1. The official support range still
+ends at 6000.0: https://docs.lunalabs.io/docs/playable/faq/
+After addressing the input compatibility blocker, run Develop Build again,
+start the plugin's local server, and check all three screens and controls in a
+browser. No further login or manual build click was needed for this investigation;
+the remaining work is integration work, not a missing automated test opportunity.

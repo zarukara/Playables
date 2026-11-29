@@ -1,0 +1,5 @@
+OK
+Unity=6000.3.8f1; playing=False; compiling=False
+Scene=Assets/_Presentation/Scenes/Main.unity; dirty=False
+Package=com.unity.playworks.upp@7.2.0; source=Local; path=D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\scripts
+Windows=Luna.Unity.EditorScripts.Interface.LunaExportWindow [Unity Playworks Plugin 7.2.0], UnityEditor.MainToolbarWindow [UnityEditor.MainToolbarWindow], UnityEditor.GameView [Game], UnityEditor.PackageManager.UI.PackageManagerWindow [Package Manager], UnityEditor.ConsoleWindow [Console], UnityEditor.SceneView [Scene], UnityEditor.Graphs.AnimatorControllerTool [Animator], UnityEditor.ProjectBrowser [Project], UnityEditor.SceneHierarchyWindow [Hierarchy], UnityEditor.InspectorWindow [Inspector]

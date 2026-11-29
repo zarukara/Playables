@@ -1,0 +1,10 @@
+Unity=6000.3.8f1
+Scene=Assets/_Presentation/Scenes/Main.unity; dirty=False
+BuiltinResource: System.String m_Name
+BuiltinResource: UnityEngine.EntityId m_EntityId
+Builtin collector static initialization: PASS
+Mesh builtins=6
+Material builtins=14
+Texture builtins=0
+Font builtins=1
+DONE
