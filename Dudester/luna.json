@@ -8,9 +8,10 @@
         "‐⁘": true
     },
     "unity": {
-        "environmentID": 84652730,
+        "environmentID": 203251278,
         "scripts": {
             "excludes": [
+                "**/Tests/",
                 "**/Editor/",
                 "**/Luna/RuntimeScripts/",
                 "**/FacebookSDK/",

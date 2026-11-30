@@ -1,0 +1,6 @@
+Unity=6000.0.50f1; playing=True; compiling=False
+Scene=Assets/_Presentation/Scenes/Main.unity; dirty=False
+Assembly=Dudester.Runtime; sources=16; output=True
+Assembly=Dudester.Editor; sources=2; output=True
+Assembly=Dudester.PlayMode.Tests; sources=1; output=True
+State=Playing; time=22,14958; kills=16

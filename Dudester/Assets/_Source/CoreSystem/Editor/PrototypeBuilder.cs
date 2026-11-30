@@ -11,7 +11,6 @@ using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.EventSystems;
-using UnityEngine.InputSystem.UI;
 using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -82,8 +81,8 @@ namespace CoreSystem
             GameSession session = new GameObject("GameSession", typeof(GameSession)).GetComponent<GameSession>();
             session.Configure(player, input, enemies, player.GetComponentInChildren<AutoWeapon>(), projectiles, effects, audio, cameraObject.GetComponent<ArenaCamera>());
             BuildUi(session);
-            GameObject eventSystem = new GameObject("EventSystem", typeof(EventSystem), typeof(InputSystemUIInputModule));
-            eventSystem.GetComponent<InputSystemUIInputModule>().AssignDefaultActions();
+            GameObject eventSystem = new GameObject("EventSystem", typeof(EventSystem), typeof(UiInputAdapter), typeof(StandaloneInputModule));
+            eventSystem.GetComponent<StandaloneInputModule>().inputOverride = eventSystem.GetComponent<UiInputAdapter>();
             EditorSceneManager.MarkSceneDirty(scene);
             EditorSceneManager.SaveScene(scene, ScenePath);
             var scenes = new List<EditorBuildSettingsScene> { new EditorBuildSettingsScene(ScenePath, true) };

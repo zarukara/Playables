@@ -1,0 +1,8 @@
+Browser smoke test, 2026-11-30, Develop build 7f66c96b-41ea-402a-b077-bf102cb121db.
+http://127.0.0.1:8000/
+TypeError: Cannot read properties of null (reading 'handle')
+at Wt.setPropertyBlock (engine/luna/script1.js:1:461046)
+at DamageFlash.ResetFlash (engine/unity/bin/UnityScriptsCompiler.js:396:33)
+at PlayerController.ResetPlayer (...:1578:28)
+at GameSession.Awake (...:967:29)
+Cause: Playworks renderer dereferences Renderer.SetPropertyBlock(null). Use an empty reusable MaterialPropertyBlock.

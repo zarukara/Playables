@@ -28,7 +28,11 @@ namespace CombatSystem
         public void ResetFlash()
         {
             remaining = 0;
-            foreach (Renderer surface in surfaces) surface.SetPropertyBlock(null);
+            // Playworks dereferences a null block; an empty block also restores
+            // the shared material without allocating or changing its colors.
+            if (block == null) block = new MaterialPropertyBlock();
+            block.Clear();
+            foreach (Renderer surface in surfaces) surface.SetPropertyBlock(block);
         }
     }
 }

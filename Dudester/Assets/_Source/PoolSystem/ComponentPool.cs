@@ -15,13 +15,16 @@ namespace PoolSystem
         {
             Capacity = Mathf.Max(1, capacity);
             available = new Stack<T>(Capacity);
-            rented = new HashSet<T>(Capacity);
             for (int i = 0; i < Capacity; i++)
             {
                 T item = Object.Instantiate(prefab, parent);
                 item.gameObject.SetActive(false);
                 available.Push(item);
             }
+            // The Playworks BCL has no HashSet(capacity) overload. Seed and clear
+            // it once so the same fixed pool still avoids growth during combat.
+            rented = new HashSet<T>(available);
+            rented.Clear();
         }
 
         public T Rent()

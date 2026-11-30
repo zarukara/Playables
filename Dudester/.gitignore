@@ -8,6 +8,7 @@
 .utmp/
 # Playworks vendor binaries are installed locally from the official release archive.
 /Tools/Playworks/
+/Tools/ReferenceAssemblies/
 /LunaTemp/
 /[Ll]ibrary/
 /[Tt]emp/

@@ -1,0 +1,7 @@
+Unity=6000.0.50f1; playing=False; compiling=False
+TargetFrameworkRootPath=D:\Git\Playables\Dudester\Tools\ReferenceAssemblies\net47\1.0.3\build
+Scene=Assets/_Presentation/Scenes/Main.unity; dirty=False
+Assembly=Dudester.Runtime; sources=17; output=True
+Assembly=Dudester.Editor; sources=3; output=True
+Assembly=Dudester.PlayMode.Tests; sources=1; output=True
+State=Menu; time=0; kills=0

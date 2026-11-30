@@ -1,0 +1,194 @@
+report@config:load 22.25
+Found a stored user info, but it is no longer valid.
+Permissions were validated successfully.
+report@account:authorize 950.57
+stderr: "rm" я┐╜я┐╜ явля┐╜я┐╜я┐╜я┐╜ я┐╜я┐╜я┐╜я┐╜реня┐╜я┐╜я┐╜ я┐╜я┐╜я┐╜ я┐╜я┐╜я┐╜шнея┐╜
+я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜, я┐╜споя┐╜я┐╜яемя┐╜я┐╜ я┐╜рограмя┐╜я┐╜я┐╜ я┐╜я┐╜я┐╜ я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜ файя┐╜я┐╜я┐╜.
+
+Exporting assets from Unity........
+
+[ Stage1 ] Assets exported from Unity and staged for further processing
+report@unity:export 5057.72
+report@config:load 14.24
+[ error ] $Failed to locate TTF file for the font named LegacyRuntime тАУ falling back to Arial substitute.
+Using C:/Windows/Fonts/arial.ttf file to generate an atlas for LegacyRuntime[796] font
+  Using alphabet  ┬з1234567890-=qwertyuiop[]asdfghjkl;'\`zxcvbnm,./┬▒!@#$%^&*()_+QWERTYUIOP{}ASDFGHJKL:"|~ZXCVBNM<>?
+Combined 97 glyphs into bitmap texture at D:/Git/Playables/Dudester/LunaTemp/stage1/tmp/fonts/LegacyRuntime-796/output_0.png (59kb)
+Resources:
+{}
+report@assets:stage2 2586.95
+report@assets:stage3 128.40
+[ Stage2 ] Assets postprocessed and bundled successfully
+report@config:unity 0.09
+report@config:load 31.67
+report@config:unity 0.05
+report@code:compose 59.43
+Authorized using stored user info.
+report@account:authorize 2.78
+╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.40+3e7442088 ╨┤╨╗╤П .NET Framework
+
+╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 30.11.2026 18:27:34.
+
+
+
+╨Я╤А╨╛╨╡╨║╤В "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л Rebuild).
+CoreClean:
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityScriptsCompiler.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityScriptsCompiler.pdb" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.Html5.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.WebGL.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\DOTween.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\JetBrains.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Newtonsoft.Json.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.Core.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.dom.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.es5.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.scripthost.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\TextMeshPro.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.UI.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.UniversalRenderPipeline.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.xml" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.Html5.xml" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.WebGL.xml" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Newtonsoft.Json.xml" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.Core.xml" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.dom.xml" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.es5.xml" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.scripthost.xml" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\Scripts.csproj.AssemblyReference.cache" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\Scripts.csproj.CoreCompileInputs.cache" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\Scripts.csproj.Up2Date" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\UnityScriptsCompiler.dll" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+  ╨д╨░╨╣╨╗ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\UnityScriptsCompiler.pdb" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+
+GenerateTargetFrameworkMonikerAttribute:
+╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В "GenerateTargetFrameworkMonikerAttribute" ╨┐╤А╨╛╨┐╤Г╤Б╨║╨░╨╡╤В╤Б╤П, ╤В╨░╨║ ╨║╨░╨║ ╨▓╤Б╨╡ ╨▓╤Л╤Е╨╛╨┤╨╜╤Л╨╡ ╤Д╨░╨╣╨╗╤Л ╨░╨║╤В╤Г╨░╨╗╤М╨╜╤Л ╨┐╨╛ ╨╛╤В╨╜╨╛╤И╨╡╨╜╨╕╤О ╨║ ╨▓╤Е╨╛╨┤╨╜╤Л╨╝.
+
+CoreCompile:
+  C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\Roslyn\csc.exe /noconfig /nowarn:CS0626,1701,1702 /fullpaths /nostdlib+ /errorreport:prompt /warn:4 /define:UNITY_LUNA;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_6000;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;UNITY_2022_1_OR_NEWER;UNITY_2022_2_OR_NEWER;UNITY_2022_3_OR_NEWER;UNITY_2023_1_OR_NEWER;UNITY_2023_2_OR_NEWER;UNITY_2023_3_OR_NEWER;UNITY_6000_0_OR_NEWER;UNITY_6000_0;UNITY_6000_0_50 /highentropyva+ /reference:D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Core.17.9.42-luna\lib\net40\Bridge.dll /reference:D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Html5.17.9.0\lib\net40\Bridge.Html5.dll /reference:D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.WebGL.1.22.0\lib\net40\Bridge.WebGL.dll /reference:D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\DOTween.1.2.705\lib\net40\DOTween.dll /reference:D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.ide.rider\3.0.0\JetBrains.dll /reference:D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Newtonsoft.Json.1.16.0\lib\net40\Newtonsoft.Json.dll /reference:D:\Gi
+t\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.Core.1.6.6733\lib\net40\Retyped.Core.dll /reference:D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.dom.2.8.6733\lib\net40\Retyped.dom.dll /reference:D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.es5.2.8.6733\lib\net40\Retyped.es5.dll /reference:D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.scripthost.2.8.6733\lib\net40\Retyped.scripthost.dll /reference:D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.textmeshpro\3.0.6\TextMeshPro.dll /reference:D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Vendor\UnityEngine.dll /reference:D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.ui\1.2.1\UnityEngine.UI.dll /reference:D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.urp\7.6\UnityEngine.UniversalRenderPipeline.dll /debug+ /debug:full /optimize- /out:obj\Debug\UnityScriptsCompiler.dll /subsystemversion:6.00 /target:library /warnaserror- /utf8output /langversion:8 D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\AudioSystem\AudioService.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\CombatSystem\AutoWeapon.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\CombatSystem\DamageFlash.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\CombatSystem\Projectile.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\CombatSystem\ProjectileSystem.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\CombatSystem\VfxService.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\CoreSystem\ArenaCamera.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\CoreSystem\GamePalette.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\CoreSystem\GameSession.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\EnemySystem\EnemyController.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\EnemySystem\EnemySpawner.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\InputSystem\PlayerInputReader.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\InputSystem\UiInputAdapter.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\PlayerSystem\PlayerController.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\PoolSystem\ComponentPool.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\UiSystem\GameUi.cs D:\Git\Playables\Dudester\LunaTemp\stage3\processed-scripts\Assets\_Source\UiSystem\SafeArea.cs Properties/AssemblyInfo.cs Sources/OtherDummyScript.cs "obj\Debug\.NETFramework,Version=v4.7.AssemblyAttributes.cs"
+
+  CompilerServer: server - server processed compilation - Scripts
+
+_CopyFilesMarkedCopyLocal:
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Html5.17.9.0\lib\net40\Bridge.Html5.dll" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.Html5.dll".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Core.17.9.42-luna\lib\net40\Bridge.dll" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.dll".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\DOTween.1.2.705\lib\net40\DOTween.dll" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\DOTween.dll".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.ide.rider\3.0.0\JetBrains.dll" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\JetBrains.dll".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Newtonsoft.Json.1.16.0\lib\net40\Newtonsoft.Json.dll" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Newtonsoft.Json.dll".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.Core.1.6.6733\lib\net40\Retyped.Core.dll" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.Core.dll".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.dom.2.8.6733\lib\net40\Retyped.dom.dll" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.dom.dll".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.WebGL.1.22.0\lib\net40\Bridge.WebGL.dll" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.WebGL.dll".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.es5.2.8.6733\lib\net40\Retyped.es5.dll" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.es5.dll".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.scripthost.2.8.6733\lib\net40\Retyped.scripthost.dll" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.scripthost.dll".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.textmeshpro\3.0.6\TextMeshPro.dll" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\TextMeshPro.dll".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Vendor\UnityEngine.dll" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.dll".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.ui\1.2.1\UnityEngine.UI.dll" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.UI.dll".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.urp\7.6\UnityEngine.UniversalRenderPipeline.dll" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.UniversalRenderPipeline.dll".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Core.17.9.42-luna\lib\net40\Bridge.xml" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.xml".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Html5.17.9.0\lib\net40\Bridge.Html5.xml" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.Html5.xml".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.WebGL.1.22.0\lib\net40\Bridge.WebGL.xml" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.WebGL.xml".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Newtonsoft.Json.1.16.0\lib\net40\Newtonsoft.Json.xml" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Newtonsoft.Json.xml".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.Core.1.6.6733\lib\net40\Retyped.Core.xml" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.Core.xml".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.dom.2.8.6733\lib\net40\Retyped.dom.xml" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.dom.xml".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.es5.2.8.6733\lib\net40\Retyped.es5.xml" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.es5.xml".
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.scripthost.2.8.6733\lib\net40\Retyped.scripthost.xml" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.scripthost.xml".
+
+  ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\Scripts.csproj.Up2Date", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+
+  ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\Scripts.csproj.Up2Date".
+
+CopyFilesToOutputDirectory:
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\UnityScriptsCompiler.dll" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityScriptsCompiler.dll".
+
+  Scripts -> D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityScriptsCompiler.dll
+
+  ╨Ъ╨╛╨┐╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╕╨╖ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\UnityScriptsCompiler.pdb" ╨▓ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityScriptsCompiler.pdb".
+
+BridgeNetCompilerTask:
+  Bridge started
+
+      To enable detailed logging, configure "logging" in bridge.json.
+
+      https://github.com/bridgedotnet/Bridge/wiki/global-configuration#logging
+
+  Bridge done
+
+╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л Rebuild).
+
+
+╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
+
+    ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+    ╨Ю╤И╨╕╨▒╨╛╨║: 0
+
+╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:05.80
+
+Source code compiled successfully!
+я╗┐
+[ error ] $я╗┐
+PHC: LP error code not found in JSON: 3015, JSON file might be outdated. Error message: Sequence contains no matching element
+
+Diagnostics gathered successfully
+report@code:build 15119.13
+report@diagnostics:verify 0.45
+report@diagnostics:upload 1028.39
+report@code:stage 7980.19
+[ Stage3 ] Code compiled and bundled successfully.
+report@code:bundle 24223.01
+report@package:stage 1687.61
+[ Stage4 ] Target platform: develop
+[ Stage4 ] Package bundled successfully
+report@assets:stats 0.15

@@ -1,0 +1,24 @@
+report@config:load 3.01
+Authorized using stored user info.
+report@account:authorize 4.31
+stderr: "rm" я┐╜я┐╜ явля┐╜я┐╜я┐╜я┐╜ я┐╜я┐╜я┐╜я┐╜реня┐╜я┐╜я┐╜ я┐╜я┐╜я┐╜ я┐╜я┐╜я┐╜шнея┐╜
+я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜, я┐╜споя┐╜я┐╜яемя┐╜я┐╜ я┐╜рограмя┐╜я┐╜я┐╜ я┐╜я┐╜я┐╜ я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜ файя┐╜я┐╜я┐╜.
+
+Exporting assets from Unity........
+
+Error: UnityEngine.MissingReferenceException, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+The object of type 'UnityEngine.InputSystem.InputActionAsset' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x0006a] in <f2f565d214ab4e3d9e060571ada8f3d9>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00010] in <f2f565d214ab4e3d9e060571ada8f3d9>:0 
+  at UnityEngine.Object.GetName () [0x00006] in <f2f565d214ab4e3d9e060571ada8f3d9>:0 
+  at UnityEngine.Object.get_name () [0x00001] in <f2f565d214ab4e3d9e060571ada8f3d9>:0 
+  at тАБ.тАБуАА.┬а (System.Object ) [0x00069] in <fac7e92b74064b32b401647ea9183f67>:0 
+  at тАБ.тАБуАА..ctor (System.String , System.Object , System.String , System.Exception , Luna.Unity.EditorScripts.LunaExpert.PDSettingsData ) [0x00012] in <fac7e92b74064b32b401647ea9183f67>:0 
+  at тАГ.тАГтАп.сЪА (System.Object , System.Exception ) [0x00017] in <fac7e92b74064b32b401647ea9183f67>:0 
+  at тАГ.тАГтАп+тАА.MoveNext () [0x0009b] in <fac7e92b74064b32b401647ea9183f67>:0 
+  at тАВ.тАВтБп.тАГ () [0x0004c] in <fac7e92b74064b32b401647ea9183f67>:0 
+  at тАА.тААтАТ.сЪА () [0x00151] in <fac7e92b74064b32b401647ea9183f67>:0 
+Caused By: 
+Error: Exceptions was thrown!
+    at _0x41f7c1.action (D:\Git\Playables\Dudester\Tools\Playworks\7.2.0\pipeline\Jakefile.js:6:2992478)

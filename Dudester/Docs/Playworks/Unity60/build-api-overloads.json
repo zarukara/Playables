@@ -1,0 +1,207 @@
+{
+    "BuildID": "6b9ecd23-572d-426b-9180-4d80b907e288",
+    "Command": "project:build",
+    "ProjectID": "19c91077c231b6f4aa3e33586cddca6d",
+    "ProjectStateHash": "9cf9c9c685e6fbef0ca4dd81d7fb660b110363088cf3c44a4f40d2e718815cd7",
+    "StageCompletedAt": 3,
+    "EarliestFatalError": 3,
+    "StartTime": 1796030353395,
+    "EndTime": 1796030375346,
+    "PlaygroundUserID": 43170,
+    "OperatingSystem": "win32",
+    "UnityPackageID": null,
+    "TargetPlatform": "develop",
+    "UnityVersion": "6000.0.50f1",
+    "LunaVersion": "7.2.0",
+    "LogCount": 8,
+    "Logs": [
+        {
+            "LogID": "fb687edd-4a54-4c86-ab61-801edbf14bda",
+            "Order": 5,
+            "Timestamp": 1796030375476,
+            "Stage": 3,
+            "ErrorType": 1,
+            "ErrorCode": "LP3006",
+            "Description": "You are not using the Luna API: Playable.InstallFullGame",
+            "Details": [
+                "You are not using the Luna API: Playable.InstallFullGame. Some ad networks require these calls. Please add these calls to ensure your playable works on all ad networks. Check documentation for more information."
+            ],
+            "DescriptionValues": [
+                "Playable",
+                "InstallFullGame"
+            ],
+            "DetailsValues": [
+                "Playable",
+                "InstallFullGame"
+            ],
+            "LogCount": 1,
+            "LinePosition": null,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "cb2cc602-d9a5-43b7-95bc-fe6f09005eed",
+            "Order": 5,
+            "Timestamp": 1796030375477,
+            "Stage": 3,
+            "ErrorType": 1,
+            "ErrorCode": "LP3015",
+            "Description": "You are not the Game Ended API: LifeCycle.GameEnded",
+            "Details": [
+                "You are not using the Game Ended API: LifeCycle.GameEnded. Some ad networks require this call, please add the event to avoid the ad being rejected."
+            ],
+            "DescriptionValues": [
+                "LifeCycle",
+                "GameEnded"
+            ],
+            "DetailsValues": [
+                "LifeCycle",
+                "GameEnded"
+            ],
+            "LogCount": 1,
+            "LinePosition": null,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "2b11d8c5-d0c3-46ce-9a4c-d42a12c5d7a5",
+            "Order": 5,
+            "Timestamp": 1796030375477,
+            "Stage": 3,
+            "ErrorType": 3,
+            "ErrorCode": "LP3007",
+            "Description": "You are not using any custom events",
+            "Details": [
+                "You are not using any custom events. It is recommended to use custom events to have a better understanding of the playable."
+            ],
+            "DescriptionValues": [
+                ""
+            ],
+            "DetailsValues": [
+                ""
+            ],
+            "LogCount": 1,
+            "LinePosition": null,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "b732c200-f188-4602-98d6-659dac858b81",
+            "Order": 5,
+            "Timestamp": 1796030375477,
+            "Stage": 3,
+            "ErrorType": 3,
+            "ErrorCode": "LP3011",
+            "Description": "You are not using any LunaPlaygroundFields attributes.",
+            "Details": [
+                "You are not using any LunaPlaygroundFields attributes, it allows you to configure your playable to different concepts to find the best variation, which can drastically improve playable performance on all ad networks."
+            ],
+            "DescriptionValues": null,
+            "DetailsValues": null,
+            "LogCount": 1,
+            "LinePosition": null,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "3c94ead3-4173-43a2-a25c-082788c1fade",
+            "Order": 0,
+            "Timestamp": 1796030356551,
+            "Stage": 1,
+            "ErrorType": 2,
+            "ErrorCode": "LP1014",
+            "Description": "We recommend running Runtime Analysis to find and remove all unused code",
+            "Details": [
+                "Navigate to the Runtime Analysis → Code tab to enable code stripping. Before uploading the playable, please make sure to have played all scenario’s of the playable in a development build to make Runtime Analysis work properly."
+            ],
+            "DescriptionValues": [],
+            "DetailsValues": [],
+            "LogCount": 1,
+            "LinePosition": 0,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "6799861d-d8bc-4460-a94c-62f5670e311d",
+            "Order": 1,
+            "Timestamp": 1796030356558,
+            "Stage": 1,
+            "ErrorType": 0,
+            "ErrorCode": "LP1032",
+            "Description": "Package(s) is not supported in Luna",
+            "Details": [
+                "Currently package(s) com.unity.timeline are not supported in Luna. We recommend you to remove it and workaround it's functionality."
+            ],
+            "DescriptionValues": [
+                "com.unity.timeline (1.8.10)"
+            ],
+            "DetailsValues": [
+                "com.unity.timeline"
+            ],
+            "LogCount": 1,
+            "LinePosition": 0,
+            "FilePath": "D:/Git/Playables/Dudester/Packages\\manifest.json",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "2416059e-8619-46ad-a604-df5fc8fba022",
+            "Order": 2,
+            "Timestamp": 1796030375341,
+            "Stage": 3,
+            "ErrorType": 0,
+            "ErrorCode": "CS1501",
+            "Description": "No overload for method 'Clear' takes 1 arguments",
+            "Details": [
+                "effect.Clear(true);"
+            ],
+            "DescriptionValues": [
+                ""
+            ],
+            "DetailsValues": [
+                ""
+            ],
+            "LogCount": 1,
+            "LinePosition": 34,
+            "FilePath": "D:\\Git\\Playables\\Dudester\\Assets\\_Source\\CombatSystem\\VfxService.cs",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 1
+        },
+        {
+            "LogID": "17629170-c8bd-463d-a93d-c451e4f24cc0",
+            "Order": 3,
+            "Timestamp": 1796030375346,
+            "Stage": 3,
+            "ErrorType": 0,
+            "ErrorCode": "CS1503",
+            "Description": "Argument 1: cannot convert from 'int' to 'System.Collections.Generic.IEqualityComparer<T>'",
+            "Details": [
+                "rented = new HashSet<T>(Capacity);"
+            ],
+            "DescriptionValues": [
+                ""
+            ],
+            "DetailsValues": [
+                ""
+            ],
+            "LogCount": 1,
+            "LinePosition": 18,
+            "FilePath": "D:\\Git\\Playables\\Dudester\\Assets\\_Source\\PoolSystem\\ComponentPool.cs",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 1
+        }
+    ]
+}

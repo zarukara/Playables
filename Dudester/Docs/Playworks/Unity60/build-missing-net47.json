@@ -1,0 +1,203 @@
+{
+    "BuildID": "3bf8d5bc-42b9-425a-ac1b-a6e9e5eaad41",
+    "Command": "project:build",
+    "ProjectID": "19c91077c231b6f4aa3e33586cddca6d",
+    "ProjectStateHash": "8eb186938e50a1fb1bc49aabb54df4af06b45413d17d22470343072ed58eb429",
+    "StageCompletedAt": 3,
+    "EarliestFatalError": 3,
+    "StartTime": 1795977411610,
+    "EndTime": 1795977431702,
+    "PlaygroundUserID": 43170,
+    "OperatingSystem": "win32",
+    "UnityPackageID": null,
+    "TargetPlatform": "develop",
+    "UnityVersion": "6000.0.50f1",
+    "LunaVersion": "7.2.0",
+    "LogCount": 8,
+    "Logs": [
+        {
+            "LogID": "3864f512-3fd6-476e-971b-578e1fe41571",
+            "Order": 4,
+            "Timestamp": 1795977431814,
+            "Stage": 3,
+            "ErrorType": 0,
+            "ErrorCode": "LP3013",
+            "Description": "You are using an unsupported JSON feature: JsonUtility.",
+            "Details": [
+                "You are using an unsupported JSON feature: JsonUtility. Please use Newtonsoft.JSON instead. "
+            ],
+            "DescriptionValues": [
+                "JsonUtility"
+            ],
+            "DetailsValues": [
+                "JsonUtility"
+            ],
+            "LogCount": 1,
+            "LinePosition": 297,
+            "FilePath": "D:\\Git\\Playables\\Dudester\\Assets\\_Source\\CoreSystem\\Tests\\PlayMode\\PrototypePlayModeTests.cs",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "33acedfe-70ee-43d0-8314-046fe500e1da",
+            "Order": 4,
+            "Timestamp": 1795977431841,
+            "Stage": 3,
+            "ErrorType": 1,
+            "ErrorCode": "LP3006",
+            "Description": "You are not using the Luna API: Playable.InstallFullGame",
+            "Details": [
+                "You are not using the Luna API: Playable.InstallFullGame. Some ad networks require these calls. Please add these calls to ensure your playable works on all ad networks. Check documentation for more information."
+            ],
+            "DescriptionValues": [
+                "Playable",
+                "InstallFullGame"
+            ],
+            "DetailsValues": [
+                "Playable",
+                "InstallFullGame"
+            ],
+            "LogCount": 1,
+            "LinePosition": null,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "6ebbde36-ec0d-4317-8512-bcf9a2eb96a3",
+            "Order": 4,
+            "Timestamp": 1795977431841,
+            "Stage": 3,
+            "ErrorType": 1,
+            "ErrorCode": "LP3015",
+            "Description": "You are not the Game Ended API: LifeCycle.GameEnded",
+            "Details": [
+                "You are not using the Game Ended API: LifeCycle.GameEnded. Some ad networks require this call, please add the event to avoid the ad being rejected."
+            ],
+            "DescriptionValues": [
+                "LifeCycle",
+                "GameEnded"
+            ],
+            "DetailsValues": [
+                "LifeCycle",
+                "GameEnded"
+            ],
+            "LogCount": 1,
+            "LinePosition": null,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "3e51cbb2-1fd4-4f4b-b9ef-d85aca62e6f9",
+            "Order": 4,
+            "Timestamp": 1795977431841,
+            "Stage": 3,
+            "ErrorType": 3,
+            "ErrorCode": "LP3007",
+            "Description": "You are not using any custom events",
+            "Details": [
+                "You are not using any custom events. It is recommended to use custom events to have a better understanding of the playable."
+            ],
+            "DescriptionValues": [
+                ""
+            ],
+            "DetailsValues": [
+                ""
+            ],
+            "LogCount": 1,
+            "LinePosition": null,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "e007cfdf-2495-4abc-8fa3-70f9586b6f97",
+            "Order": 4,
+            "Timestamp": 1795977431842,
+            "Stage": 3,
+            "ErrorType": 3,
+            "ErrorCode": "LP3011",
+            "Description": "You are not using any LunaPlaygroundFields attributes.",
+            "Details": [
+                "You are not using any LunaPlaygroundFields attributes, it allows you to configure your playable to different concepts to find the best variation, which can drastically improve playable performance on all ad networks."
+            ],
+            "DescriptionValues": null,
+            "DetailsValues": null,
+            "LogCount": 1,
+            "LinePosition": null,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "2e290019-429f-413c-aab0-999ead14b8e5",
+            "Order": 0,
+            "Timestamp": 1795977416339,
+            "Stage": 1,
+            "ErrorType": 2,
+            "ErrorCode": "LP1014",
+            "Description": "We recommend running Runtime Analysis to find and remove all unused code",
+            "Details": [
+                "Navigate to the Runtime Analysis → Code tab to enable code stripping. Before uploading the playable, please make sure to have played all scenario’s of the playable in a development build to make Runtime Analysis work properly."
+            ],
+            "DescriptionValues": [],
+            "DetailsValues": [],
+            "LogCount": 1,
+            "LinePosition": 0,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "3de70b9f-1b8c-4d05-8328-28790852252a",
+            "Order": 1,
+            "Timestamp": 1795977416345,
+            "Stage": 1,
+            "ErrorType": 0,
+            "ErrorCode": "LP1032",
+            "Description": "Package(s) is not supported in Luna",
+            "Details": [
+                "Currently package(s) com.unity.timeline are not supported in Luna. We recommend you to remove it and workaround it's functionality."
+            ],
+            "DescriptionValues": [
+                "com.unity.timeline (1.8.10)"
+            ],
+            "DetailsValues": [
+                "com.unity.timeline"
+            ],
+            "LogCount": 1,
+            "LinePosition": 0,
+            "FilePath": "D:/Git/Playables/Dudester/Packages\\manifest.json",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "3d4c455f-5bf0-4b52-a489-df6a847626a1",
+            "Order": 2,
+            "Timestamp": 1795977431702,
+            "Stage": 3,
+            "ErrorType": 0,
+            "ErrorCode": "LP3016",
+            "Description": "Msbuild failed when processing the file 'D:\\Git\\Playables\\Dudester\\Tools\\Playworks\\7.2.0\\pipeline\\templates\\LunaCompiler\\Scripts\\Scripts.csproj' with message: D:\\Git\\Playables\\Dudester\\Tools\\Playworks\\7.2.0\\tools\\msbuild-mono-custom\\Microsoft.Common.CurrentVersion.targets: (1232, 5): The reference assemblies for .NETFramework,Version=v4.7 were not found. To resolve this, install the Developer Pack (SDK/Targeting Pack) for this framework version or retarget your application. You can download .NET Framework Developer Packs at https://aka.ms/msbuild/developerpacks",
+            "Details": null,
+            "DescriptionValues": [
+                "Msbuild failed when processing the file 'D:\\Git\\Playables\\Dudester\\Tools\\Playworks\\7.2.0\\pipeline\\templates\\LunaCompiler\\Scripts\\Scripts.csproj' with message: D:\\Git\\Playables\\Dudester\\Tools\\Playworks\\7.2.0\\tools\\msbuild-mono-custom\\Microsoft.Common.CurrentVersion.targets: (1232, 5): The reference assemblies for .NETFramework,Version=v4.7 were not found. To resolve this, install the Developer Pack (SDK/Targeting Pack) for this framework version or retarget your application. You can download .NET Framework Developer Packs at https://aka.ms/msbuild/developerpacks"
+            ],
+            "DetailsValues": null,
+            "LogCount": 1,
+            "LinePosition": null,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 1
+        }
+    ]
+}

@@ -31,7 +31,7 @@ namespace CombatSystem
             ParticleSystem effect = pools[kind].Rent();
             if (effect == null) return;
             effect.transform.position = position;
-            effect.Clear(true);
+            effect.Clear(); // withChildren defaults to true; supported by Playworks.
             effect.Play(true);
             active.Add(new Burst { effect = effect, kind = kind, remaining = .8f });
         }

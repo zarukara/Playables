@@ -43,6 +43,39 @@ namespace CoreSystem
         }
 
         [UnityTest]
+        public IEnumerator MouseClickStartsGameThroughCompatibleUiModule()
+        {
+            var previousBehavior = UnityEngine.InputSystem.InputSystem.settings.backgroundBehavior;
+            UnityEngine.InputSystem.InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
+#if UNITY_EDITOR
+            var previousEditorBehavior = UnityEngine.InputSystem.InputSystem.settings.editorInputBehaviorInPlayMode;
+            UnityEngine.InputSystem.InputSystem.settings.editorInputBehaviorInPlayMode = InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
+#endif
+            Mouse mouse = UnityEngine.InputSystem.InputSystem.AddDevice<Mouse>();
+            try
+            {
+                Canvas.ForceUpdateCanvases();
+                var position = RectTransformUtility.WorldToScreenPoint(null, ui.PlayButton.transform.position);
+                UnityEngine.InputSystem.InputSystem.QueueStateEvent(mouse, new MouseState { position = position });
+                yield return null;
+                UnityEngine.InputSystem.InputSystem.QueueStateEvent(mouse, new MouseState { position = position }.WithButton(MouseButton.Left));
+                yield return null;
+                UnityEngine.InputSystem.InputSystem.QueueStateEvent(mouse, new MouseState { position = position });
+                yield return null;
+                Assert.That(session.State, Is.EqualTo(SessionState.Playing));
+                Assert.That(ui.MenuPanel.activeSelf, Is.False);
+            }
+            finally
+            {
+                UnityEngine.InputSystem.InputSystem.RemoveDevice(mouse);
+                UnityEngine.InputSystem.InputSystem.settings.backgroundBehavior = previousBehavior;
+#if UNITY_EDITOR
+                UnityEngine.InputSystem.InputSystem.settings.editorInputBehaviorInPlayMode = previousEditorBehavior;
+#endif
+            }
+        }
+
+        [UnityTest]
         public IEnumerator KeyboardMovesPlayerThroughInputSystem()
         {
             var previousBehavior = UnityEngine.InputSystem.InputSystem.settings.backgroundBehavior;

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="15" result="Passed" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 15:23:54Z" end-time="2026-11-30 15:24:15Z" duration="21,6191491">
+  <test-suite type="TestSuite" id="1022" name="Dudester" fullname="Dudester" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-11-30 15:23:54Z" end-time="2026-11-30 15:24:15Z" duration="21.619149" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1017" name="Dudester.PlayMode.Tests.dll" fullname="D:/Git/Playables/Dudester/Library/ScriptAssemblies/Dudester.PlayMode.Tests.dll" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-11-30 15:23:54Z" end-time="2026-11-30 15:24:15Z" duration="21.612274" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="6656" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1018" name="CoreSystem" fullname="CoreSystem" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-11-30 15:23:54Z" end-time="2026-11-30 15:24:15Z" duration="21.610845" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestFixture" id="1001" name="PrototypePlayModeTests" fullname="CoreSystem.PrototypePlayModeTests" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-11-30 15:23:54Z" end-time="2026-11-30 15:24:15Z" duration="21.608816" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1014" name="AutonomousCombatProducesKillsAndAudio" fullname="CoreSystem.PrototypePlayModeTests.AutonomousCombatProducesKillsAndAudio" methodname="AutonomousCombatProducesKillsAndAudio" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" seed="2044833836" result="Passed" start-time="2026-11-30 15:23:54Z" end-time="2026-11-30 15:23:55Z" duration="0.742295" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1016" name="CaptureVisualEvidence" fullname="CoreSystem.PrototypePlayModeTests.CaptureVisualEvidence" methodname="CaptureVisualEvidence" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" seed="1538865927" result="Passed" start-time="2026-11-30 15:23:55Z" end-time="2026-11-30 15:23:56Z" duration="0.904126" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1006" name="CombatEventsPlayDistinctAssignedSounds" fullname="CoreSystem.PrototypePlayModeTests.CombatEventsPlayDistinctAssignedSounds" methodname="CombatEventsPlayDistinctAssignedSounds" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" seed="424544438" result="Passed" start-time="2026-11-30 15:23:56Z" end-time="2026-11-30 15:23:56Z" duration="0.229594" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1007" name="CombatSoundsReachAudioListener" fullname="CoreSystem.PrototypePlayModeTests.CombatSoundsReachAudioListener" methodname="CombatSoundsReachAudioListener" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" seed="386636194" result="Passed" start-time="2026-11-30 15:23:56Z" end-time="2026-11-30 15:23:57Z" duration="1.704220" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1012" name="DeathStopsSimulationAndRepeatedRestartDoesNotDuplicate" fullname="CoreSystem.PrototypePlayModeTests.DeathStopsSimulationAndRepeatedRestartDoesNotDuplicate" methodname="DeathStopsSimulationAndRepeatedRestartDoesNotDuplicate" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" seed="889486705" result="Passed" start-time="2026-11-30 15:23:57Z" end-time="2026-11-30 15:23:58Z" duration="0.478392" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1005" name="DiagonalSpeedAndArenaBoundsAreCorrect" fullname="CoreSystem.PrototypePlayModeTests.DiagonalSpeedAndArenaBoundsAreCorrect" methodname="DiagonalSpeedAndArenaBoundsAreCorrect" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" seed="1724841105" result="Passed" start-time="2026-11-30 15:23:58Z" end-time="2026-11-30 15:23:58Z" duration="0.254833" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1011" name="EnemyContactDamageHasCooldownAndDeathReturnsToPool" fullname="CoreSystem.PrototypePlayModeTests.EnemyContactDamageHasCooldownAndDeathReturnsToPool" methodname="EnemyContactDamageHasCooldownAndDeathReturnsToPool" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" seed="1150172713" result="Passed" start-time="2026-11-30 15:23:58Z" end-time="2026-11-30 15:23:58Z" duration="0.268830" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1013" name="EnemyPoolIsBoundedAndReusable" fullname="CoreSystem.PrototypePlayModeTests.EnemyPoolIsBoundedAndReusable" methodname="EnemyPoolIsBoundedAndReusable" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" seed="813833476" result="Passed" start-time="2026-11-30 15:23:58Z" end-time="2026-11-30 15:23:59Z" duration="0.223123" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1004" name="KeyboardMovesPlayerThroughInputSystem" fullname="CoreSystem.PrototypePlayModeTests.KeyboardMovesPlayerThroughInputSystem" methodname="KeyboardMovesPlayerThroughInputSystem" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" seed="1498143268" result="Passed" start-time="2026-11-30 15:23:59Z" end-time="2026-11-30 15:23:59Z" duration="0.551562" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1002" name="MenuAndPlayButtonStartTheRealLoop" fullname="CoreSystem.PrototypePlayModeTests.MenuAndPlayButtonStartTheRealLoop" methodname="MenuAndPlayButtonStartTheRealLoop" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" seed="1131431738" result="Passed" start-time="2026-11-30 15:23:59Z" end-time="2026-11-30 15:24:00Z" duration="1.163428" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1003" name="MouseClickStartsGameThroughCompatibleUiModule" fullname="CoreSystem.PrototypePlayModeTests.MouseClickStartsGameThroughCompatibleUiModule" methodname="MouseClickStartsGameThroughCompatibleUiModule" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" seed="947449019" result="Passed" start-time="2026-11-30 15:24:00Z" end-time="2026-11-30 15:24:01Z" duration="0.342116" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1010" name="ProjectileChoosesFirstIntersectionAndExpires" fullname="CoreSystem.PrototypePlayModeTests.ProjectileChoosesFirstIntersectionAndExpires" methodname="ProjectileChoosesFirstIntersectionAndExpires" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" seed="1748839817" result="Passed" start-time="2026-11-30 15:24:01Z" end-time="2026-11-30 15:24:01Z" duration="0.221463" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1015" name="SustainedEnemyPressureEndsInGameOver" fullname="CoreSystem.PrototypePlayModeTests.SustainedEnemyPressureEndsInGameOver" methodname="SustainedEnemyPressureEndsInGameOver" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" seed="736204229" result="Passed" start-time="2026-11-30 15:24:01Z" end-time="2026-11-30 15:24:15Z" duration="14.074486" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1009" name="SweptProjectileHitsOnceAndRestoresSharedMaterial" fullname="CoreSystem.PrototypePlayModeTests.SweptProjectileHitsOnceAndRestoresSharedMaterial" methodname="SweptProjectileHitsOnceAndRestoresSharedMaterial" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" seed="274246624" result="Passed" start-time="2026-11-30 15:24:15Z" end-time="2026-11-30 15:24:15Z" duration="0.227050" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1008" name="TargetLockIgnoresCloserEnemyAndReleasesOutsideRange" fullname="CoreSystem.PrototypePlayModeTests.TargetLockIgnoresCloserEnemyAndReleasesOutsideRange" methodname="TargetLockIgnoresCloserEnemyAndReleasesOutsideRange" classname="CoreSystem.PrototypePlayModeTests" runstate="Runnable" seed="1210237797" result="Passed" start-time="2026-11-30 15:24:15Z" end-time="2026-11-30 15:24:15Z" duration="0.212405" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Saving results to: Docs/Playworks/Unity60/playmode-results.xml
+]]></output>
+          </test-case>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

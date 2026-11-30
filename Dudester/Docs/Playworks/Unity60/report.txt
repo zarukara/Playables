@@ -1,0 +1,139 @@
+Dudester — завершение интеграции Playworks на Unity 6.0
+Проверено 30.11.2026. Unity 6000.0.50f1, Unity Playworks Plugin 7.2.0.
+
+Результат
+Package Manager разрешает зависимости. Пользовательские C#-сборки компилируются.
+Main открывается и работает. Финальный Develop Build успешно создан:
+8a8771fe-7062-4e1a-bc73-ee17a5b242f7.
+Выход: LunaTemp/stage4/develop/index.html. Запускать через локальный сервер
+Playworks (кнопка Open in browser), а не непосредственно через file://.
+В этой сессии сервер доступен по http://127.0.0.1:8000/.
+Creative Library: публикация/загрузка креатива НЕ выполнялась.
+
+Обнаруженные причины и исправления
+1. manifest.json сохранил встроенные модули и версии пакетов от Unity 6.3.
+   В установленной Unity 6000.0.50f1 отсутствуют встроенные модули
+   com.unity.modules.adaptiveperformance и com.unity.modules.vectorgraphics.
+   Пользовательский код не использует их API; удалены только эти две записи.
+   Пакеты приведены к версиям из этой установки Unity:
+   - Universal RP 17.3.0 -> 17.0.4;
+   - Test Framework 1.6.0 -> 1.5.1;
+   - Multiplayer Center 1.0.1 -> 1.0.0.
+   packages-lock.json пересоздан самим Package Manager с согласованными
+   транзитивными зависимостями. Input System 1.18.0, Timeline 1.8.10,
+   uGUI 2.0.0 и остальные необходимые пакеты сохранены.
+
+2. Исторический патч ScenesCollection для Unity 6.3 здесь не нужен:
+   UnityEditor.BuiltinResource в Unity 6.0 снова содержит int m_InstanceID,
+   который ожидает официальный Playworks. Восстановлен оригинальный
+   Tools/Playworks/7.2.0/scripts/Editor/EditorScripts.dll.
+   SHA256: A8D1A6F5C87DBE81B53BCC310CC13FBF4CB31B62C2E7C7B05A34136F8B38421F.
+   Patch-PlayworksUnity63.ps1 оставлен как исторический инструмент отката;
+   автоматически не запускается и применение к Unity 6.0 запрещено проверкой.
+   Подробности прежней ошибки: ../scenes-collection-fix.txt.
+
+3. Следующий экспорт падал на уничтоженном InputActionAsset, используемом
+   InputSystemUIInputModule. Этот UI-модуль не поддерживается Playworks.
+   Только backend EventSystem в Main заменён на StandaloneInputModule и
+   UiInputAdapter. В обычной Unity адаптер читает существующий Input System;
+   в Playworks используется поддерживаемый legacy Input. Вид, расположение
+   HUD, действия кнопок и игровые параметры не изменялись. PrototypeBuilder
+   создаёт тот же совместимый EventSystem; вся сцена не перегенерировалась.
+   В PlayerInputReader ветка UNITY_LUNA читает WASD/стрелки через GetKey:
+   GetAxisRaw давал нулевые оси в экспортированном плейбле.
+
+4. Компилятору Playworks не хватало reference assemblies .NET Framework 4.7
+   (LP3016). На машине есть другие targeting packs, но нет нужного 4.7.
+   Добавлен локальный reference-only пакет Microsoft.NETFramework.
+   ReferenceAssemblies.net47 1.0.3 из официального NuGet, с проверкой SHA256.
+   Tools/Setup-PlayworksBuild.ps1 воспроизводит подготовку. Editor-компонент
+   PlayworksBuildEnvironment задаёт TargetFrameworkRootPath только в процессе
+   Unity. Версия Unity, API Compatibility и системные переменные не менялись.
+
+5. Тестовые C#-исходники исключены из Playworks через **/Tests/ в luna.json.
+   Сами тесты сохранены и запускаются в Unity. Неподдерживаемые перегрузки
+   заменены эквивалентными: HashSet(capacity) -> предварительно заполненный
+   и очищенный HashSet; ParticleSystem.Clear(true) -> Clear().
+   Браузер затем падал на Renderer.SetPropertyBlock(null); ResetFlash теперь
+   передаёт повторно используемый пустой MaterialPropertyBlock. Это сохраняет
+   сброс материала и устраняет null-handle ошибку движка Playworks.
+
+6. В URP Global Settings после понижения Unity оставались шесть managed
+   references на типы из URP 17.3, которых нет в 17.0.4. Удалены только
+   подтверждённые missing-type записи штатным API Unity. Ассет сохранён,
+   число missing types после очистки — 0. Перечень в urp-missing-types-fixed.txt.
+   Проект использует встроенный рендерер; переключения pipeline не было.
+
+Фактически выполненные проверки
+- Unity PackageManager.Client.List(false, true): SUCCESS (packages-resolved.txt).
+- Main открыт в Unity 6000.0.50f1, сохранён, компиляция завершена;
+  Dudester.Runtime, Dudester.Editor и Dudester.PlayMode.Tests собраны.
+- Play Mode: 15 тестов пройдено, 0 ошибок, 0 пропусков; повторный финальный
+  запуск 30.11.2026, 15:23:54–15:24:15 UTC (playmode-results.xml).
+  Проверены движение, границы, пулы, стрельба, урон, звук, смерть/Restart
+  и реальный mouse click через новый UI input backend.
+- Повторный Develop Build после последней правки GetKey: SUCCESS.
+  Диагностика EarliestFatalError=0; лог заканчивается Stage4 Package bundled
+  successfully; скриншот подтверждает диалог «Сборка завершена».
+- Браузер: Play запускает бой, D/стрелки/W/S перемещают персонажа,
+  счётчик убийств растёт, при контакте с врагами уменьшается здоровье.
+  Итог полного цикла и снимки: browser-check.txt / browser-*.jpg.
+- В экспорт идёт только Main, startupScene=0; SampleScene остаётся выключена.
+  Менять список сцен не требовалось.
+
+Оставшиеся сообщения и границы проверки
+В Develop остаются шесть рекомендаций Severity=0: InstallFullGame,
+LifeCycle.GameEnded, custom events, LunaPlaygroundFields, Runtime Analysis,
+неподдерживаемый Timeline (в Main не используется). Они не блокируют сборку.
+В логе также есть fallback LegacyRuntime -> Arial, сообщение о Windows-команде
+rm и ошибке форматирования диагностики LP3015; последующие этапы завершаются.
+Unity сообщает о вариантах WebGL1-шейдеров; браузерный билд использует WebGL2.
+Здесь не подтверждается готовность к требованиям конкретной рекламной сети,
+работа на физических телефонах или субъективное качество звука в браузере.
+Публикация и добавление рекламных CTA/аналитики в эту задачу не входят.
+
+Воспроизведение на другой машине
+Открыть проект Unity 6000.0.50f1. Официальный Playworks 7.2.0 установлен
+локально в Tools/Playworks/7.2.0/scripts и исключён из Git, как и раньше.
+При отсутствии плагина получить официальный архив и восстановить эту папку.
+Если нет .NET Framework 4.7 targeting pack, выполнить в PowerShell:
+  ./Tools/Setup-PlayworksBuild.ps1
+После этого перезапустить Unity, проверить путь MSBuild в Playworks и нажать
+Develop Build / Open in browser. На текущей машине эти шаги уже выполнены.
+
+Изменённые файлы (относительно Git HEAD до завершения интеграции)
+- Packages/manifest.json; Packages/packages-lock.json.
+- Assets/_Source/InputSystem/UiInputAdapter.cs (+ .meta);
+  Assets/_Source/InputSystem/PlayerInputReader.cs.
+- Assets/_Source/CoreSystem/Editor/PlayworksBuildEnvironment.cs (+ .meta);
+  Assets/_Source/CoreSystem/Editor/PrototypeBuilder.cs;
+  Assets/_Source/CoreSystem/Tests/PlayMode/PrototypePlayModeTests.cs.
+- Assets/_Source/CombatSystem/DamageFlash.cs; CombatSystem/VfxService.cs;
+  Assets/_Source/PoolSystem/ComponentPool.cs.
+- Assets/_Presentation/Scenes/Main.unity — EventSystem и штатная
+  пересериализация Unity 6.0, без изменения игрового HUD.
+- Assets/_Support/Settings/UniversalRenderPipelineGlobalSettings.asset;
+  Assets/SVC_Luna.asset — шейдерные данные, обновлённые Unity/Playworks.
+- ProjectSettings/ProjectVersion.txt — уже выполненный пользователем переход
+  на 6000.0.50f1 сохранён в Git, агент версию не менял.
+- ProjectSettings/ProjectSettings.asset; QualitySettings.asset;
+  ShaderGraphSettings.asset — штатная пересериализация Unity 6.0.
+- luna.json; .gitignore; Tools/Setup-PlayworksBuild.ps1;
+  Tools/Patch-PlayworksUnity63.ps1; Docs/Playworks/Unity60/*.
+Временные Editor-драйвер и harness запуска тестов удалены. Автоматически
+созданные списки unusedModules/Classes/Methods не включены в коммит:
+сохранены исходные пустые значения; runtime analysis отключён как и раньше.
+
+Откат
+До работы сохранён Git snapshot refs/codex/backup/unity60-packages-2026-11-29
+(814dc9e2cc2ef52f5791f02fe1b6ee1a480887b9) и локальные резервные копии в
+.utmp/unity60-before-fix-2026-11-29. Он включает исходные пользовательские
+изменения; для сравнения/восстановления выбирать конкретные файлы, не делать
+безусловный reset поверх последующей работы.
+
+Официальные источники
+https://docs.lunalabs.io/docs/playable/setup/dependencies/
+https://docs.lunalabs.io/docs/playable/setup/install-plugin/
+https://docs.lunalabs.io/docs/playable/common-issues/input/input-not-working/
+https://docs.lunalabs.io/docs/playable/code/code-excludes/
+https://www.nuget.org/packages/Microsoft.NETFramework.ReferenceAssemblies.net47/1.0.3

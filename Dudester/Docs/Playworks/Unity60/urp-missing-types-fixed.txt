@@ -1,0 +1,7 @@
+1518361196270714880: UnityEngine.Rendering.UnifiedRayTracing.RayTracingRenderPipelineResources
+1518361196270714883: UnityEngine.Rendering.Universal.OnTilePostProcessResource
+1518361196270714887: UnityEngine.Rendering.URPReflectionProbeSettings
+1518361196270714889: UnityEngine.Rendering.VrsRenderPipelineRuntimeResources
+1518361196270714890: UnityEngine.Rendering.RenderingDebuggerRuntimeResources
+1518361196270714891: UnityEngine.Rendering.LightmapSamplingSettings
+Remaining missing types: 0

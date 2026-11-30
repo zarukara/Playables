@@ -1,5 +1,7 @@
 # Local compatibility patch for Playworks 7.2.0 on Unity 6000.3.8f1.
 # Run from PowerShell; the official vendor archive is not modified.
+# Historical tool: Unity 6000.0.50f1 uses the OFFICIAL DLL, restored with -Restore.
+# This script is never run automatically and refuses to apply on Unity 6.0.
 [CmdletBinding()]
 param(
     [string]$UnityEditor = 'C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor',
